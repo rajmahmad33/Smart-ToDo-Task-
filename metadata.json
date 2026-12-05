@@ -1,0 +1,6 @@
+{
+  "name": "Smart To-Do List Application",
+  "description": "A clean, responsive student task manager built with HTML, CSS, JavaScript, and browser Local Storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
