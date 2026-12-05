@@ -4,7 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig((base: '/smart-to-do-list-application/',) => {
   return {
     plugins: [
       react(),
