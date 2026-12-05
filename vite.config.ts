@@ -4,9 +4,13 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig((base: '/smart-to-do-list-application/',) => {
-  return {
-    plugins: [
+export default defineConfig({
+  base: '/Smart-ToDo-Task-/',
+
+  plugins: [
+    // Keep your existing plugins here
+  ],
+})
       react(),
       tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
